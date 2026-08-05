@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Uploaded files
+uploads/*
+!uploads/.gitkeep
+
+# Compiled model (optional: comment out to keep it in repo)
+# model.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
